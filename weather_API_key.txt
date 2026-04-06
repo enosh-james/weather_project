@@ -1,4 +1,0 @@
-5ce9e67f5f42b329baf90af0a8b1be64
-
-weather:
-dcbdbb008abdb2dbbf6651349516c8a2
